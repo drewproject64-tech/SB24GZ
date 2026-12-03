@@ -1,10 +1,10 @@
 # Khmer Daily Tools
 
-A standalone Khmer-language Telegram utility bot: calculator, text counter and unit converter. No promotions, external redirects or user-data collection.
+A standalone Khmer-language Telegram utility bot: calculator, text counter and unit converter. No promotions, external redirects or user-data collection. Text word count is whitespace-based, not Khmer linguistic segmentation.
 
 ## Setup
 1. Python 3.12: `pip install -r requirements.txt`.
-2. Set `BOT_TOKEN` in the environment (never commit it). Use the token for @SB24GZtool_bot.
+2. Set `BOT_TOKEN` in the environment (never commit it).
 3. Run `python bot.py`.
 4. Set a neutral utility profile picture through BotFather. Startup sets bot name, short description, full description and commands.
 
